@@ -1,0 +1,16 @@
+[package]
+name = "NFT-Achievement-Badge"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule='0xb55c4085ec9eedb140a3f0d2e4817c937cac0a1ed33e8f3238836c75f126ea58'
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
+
